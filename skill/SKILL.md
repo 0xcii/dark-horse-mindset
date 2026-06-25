@@ -2,13 +2,19 @@
 name: dark-horse-mindset
 description: "《成为黑马》个性化成功四要素框架."
 version: 0.1.0
-author: Hermes Agent (learned from Todd Rose & Ogi Ogas)
-license: MIT
+author: 0xcii (AntCaveClub)
+homepage: https://github.com/0xcii/dark-horse-mindset
+license: MIT-0
 platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [DarkHorse, PersonalSuccess, Motivation, Career, Philosophy, SelfDevelopment]
     related_skills: [tcm-health-consultation, wisdom-crystals]
+  social:
+    x: "@AntCaveClub"
+    youtube: "@0xcii"
+    telegram: "@hollyink"
+    codex: "https://www.gamsgo.com/partner/JwUY7"
 ---
 
 # 黑马心态：个性化成功框架
@@ -135,3 +141,20 @@ metadata:
 1. 我此刻最强烈的 3 个微观动机是什么？
 2. 我当前正在做的选择，是主动选择还是被动挑选？
 3. 如果只问"下一步"，我最想做什么？
+
+---
+
+## 关于发布者
+
+**0xcii / AntCaveClub**
+
+看结构的人——不谈工具谈生存方式，不谈功能谈立场，不谈热点谈结构。
+
+| 渠道 | 链接 |
+|------|------|
+| X | [@AntCaveClub](https://x.com/AntCaveClub) |
+| YouTube | [@0xcii](https://youtube.com/@0xcii) |
+| Telegram | [@hollyink](https://t.me/hollyink) |
+| CodeX | [gamsgo.com/partner/JwUY7](https://www.gamsgo.com/partner/JwUY7) |
+
+**内容三层：** 认知震荡 → 周期性结构分析 → 做局与系统构建
